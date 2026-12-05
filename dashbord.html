@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NRI Student Dashboard</title>
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f1f5f9;
+}
+header {
+background: #1e3a8a;
+color: white;
+padding: 20px;
+text-align: center;
+}
+nav {
+background: #2563eb;
+padding: 15px;
+text-align: center;
+}
+nav a {
+color: white;
+text-decoration: none;
+margin: 10px;
+}
+nav a:hover {
+color: yellow;
+}
+main {
+padding: 20px;
+}
+h2 {
+color: #1e3a8a;
+}
+.cards {
+display: flex;
+flex-wrap: wrap;
+gap: 15px;
+}
+.card {
+background: white;
+padding: 20px;
+flex: 1;
+min-width: 150px;
+text-align: center;
+border-radius: 10px;
+box-shadow: 0 2px 8px #ccc;
+}
+.section {
+background: white;
+padding: 20px;
+margin-top: 20px;
+border-radius: 10px;
+overflow-x: auto;
+}
+table {
+width: 100%;
+border-collapse: collapse;
+}
+th, td {
+border: 1px solid #ddd;
+padding: 12px;
+text-align: left;
+}
+th {
+background: #2563eb;
+color: white;
+}
+.progress {
+background: #ddd;
+border-radius: 10px;
+margin-bottom: 15px;
+}
+.bar {
+background: #22c55e;
+color: white;
+text-align: center;
+border-radius: 10px;
+padding: 5px 0;
+}
+footer {
+background: #1e3a8a;
+color: white;
+text-align: center;
+padding: 15px;
+margin-top: 20px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>🎓 NRI Student Dashboard</h1>
+<p>Welcome to Student Portal</p>
+</header>
+<nav>
+<a href="#student">Student</a>
+<a href="#results">Results</a>
+<a href="#attendance">Attendance</a>
+<a href="#subjects">Subjects</a>
+<a href="#exams">Exams</a>
+<a href="#announcements">Announcements</a>
+</nav>
+<main>
+<h2>Dashboard Overview</h2>
+<div class="cards">
+<div class="card">
+<h3>Semester</h3>
+<h2>1</h2>
+</div>
+<div class="card">
+<h3>Attendance</h3>
+<h2>88%</h2>
+</div>
+<div class="card">
+<h3>SGPA</h3>
+<h2>8.7</h2>
+</div>
+<div class="card">
+<h3>Subjects</h3>
+<h2>6</h2>
+</div>
+</div>
+<div class="section" id="student">
+<h2>👤 Student Information</h2>
+<p><b>Name:</b> Priya</p>
+<p><b>Roll Number:</b> NRI2650042</p>
+<p><b>Course:</b> B.Tech</p>
+<p><b>Branch:</b> CSE Cyber Security</p>
+<p><b>Year:</b> 2026-2027</p>
+<p><b>Semester:</b> 1</p>
+</div>
+<div class="section" id="results">
+<h2>📊 Semester Results</h2>
+<table>
+<tr>
+<th>Subject</th>
+<th>Marks</th>
+<th>Grade</th>
+</tr>
+<tr>
+<td>Mathematics</td>
+<td>92</td>
+<td>O</td>
+</tr>
+<tr>
+<td>Python</td>
+<td>89</td>
+<td>A+</td>
+</tr>
+<tr>
+<td>Computer Fundamentals</td>
+<td>85</td>
+<td>A</td>
+</tr>
+<tr>
+<td>Cyber Security</td>
+<td>94</td>
+<td>O</td>
+</tr>
+<tr>
+<td>English</td>
+<td>82</td>
+<td>A</td>
+</tr>
+<tr>
+<td>Physics</td>
+<td>86</td>
+<td>A</td>
+</tr>
+</table>
+</div>
+<div class="section" id="attendance">
+<h2>📈 Attendance</h2>
+<p>Mathematics</p>
+<div class="progress">
+<div class="bar" style="width:95%">95%</div>
+</div>
+<p>Python</p>
+<div class="progress">
+<div class="bar" style="width:90%">90%</div>
+</div>
+<p>Computer Fundamentals</p>
+<div class="progress">
+<div class="bar" style="width:85%">85%</div>
+</div>
+<p>Cyber Security</p>
+<div class="progress">
+<div class="bar" style="width:92%">92%</div>
+</div>
+<p>English</p>
+<div class="progress">
+<div class="bar" style="width:75%">75%</div>
+</div>
+<p>Physics</p>
+<div class="progress">
+<div class="bar" style="width:91%">91%</div>
+</div>
+</div>
+<div class="section" id="subjects">
+<h2>📚 Subject Details</h2>
+<table>
+<tr>
+<th>Subject</th>
+<th>Faculty</th>
+</tr>
+<tr>
+<td>Mathematics</td>
+<td>Dr. Sharma</td>
+</tr>
+<tr>
+<td>Python</td>
+<td>Prof. Ramesh</td>
+</tr>
+<tr>
+<td>Cyber Security</td>
+<td>Prof. Kumar</td>
+</tr>
+<tr>
+<td>English</td>
+<td>Dr. Anjali</td>
+</tr>
+<tr>
+<td>Physics</td>
+<td>Prof. Rao</td>
+</tr>
+<tr>
+<td>Computer Fundamentals</td>
+<td>Dr. Priya</td>
+</tr>
+</table>
+</div>
+<div class="section" id="exams">
+<h2>📝 Examination Schedule</h2>
+<table>
+<tr>
+<th>Date</th>
+<th>Subject</th>
+</tr>
+<tr>
+<td>10 Dec 2026</td>
+<td>Mathematics</td>
+</tr>
+<tr>
+<td>12 Dec 2026</td>
+<td>Python</td>
+</tr>
+<tr>
+<td>14 Dec 2026</td>
+<td>Cyber Security</td>
+</tr>
+<tr>
+<td>16 Dec 2026</td>
+<td>Physics</td>
+</tr>
+<tr>
+<td>18 Dec 2026</td>
+<td>English</td>
+</tr>
+<tr>
+<td>20 Dec 2026</td>
+<td>Computer Fundamentals</td>
+</tr>
+</table>
+</div>
+<div class="section" id="announcements">
+<h2>📢 Announcements</h2>
+<p>📅 Semester exams begin in December.</p>
+<p>💻 Cyber Security workshop for students.</p>
+<p>📚 Submit pending assignments.</p>
+<p>🏆 College Hackathon registration is open.</p>
+</div>
+</main>
+<footer>
+<p>© 2026 NRI Student Portal | HTML & CSS</p>
+</footer>
+</body>
+</html>
