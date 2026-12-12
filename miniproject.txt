@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Book Store</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #35495e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            background-color: #222;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+        .search {
+            text-align: center;
+            margin: 25px;
+        }
+
+        .search input {
+            padding: 10px;
+            width: 250px;
+        }
+
+        .search button {
+            padding: 10px 15px;
+            background-color: #35495e;
+            color: white;
+            border: none;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        .book-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 25px;
+        }
+        .book {
+            background-color: white;
+            width: 200px;
+            text-align: center;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px gray;
+        }
+
+        .book img {
+            width: 150px;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .book h3 {
+            color: #35495e;
+        }
+
+        .price {
+            color: green;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .book button {
+            background-color: orange;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .book button:hover {
+            background-color: darkorange;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Online Book Store</h1>
+        <p>Find Your Favourite Books Here!</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Books</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="search">
+        <input type="text" placeholder="Search for books...">
+        <button>Search</button>
+    </div>
+
+    <h2>Available Books</h2>
+
+    <div class="book-container">
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/title/The%20Alchemist-M.jpg">
+            <h3>The Alchemist</h3>
+            <p>Author: Paulo Coelho</p>
+            <p class="price">₹250</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/title/Harry%20Potter-M.jpg">
+            <h3>Harry Potter</h3>
+            <p>Author: J.K. Rowling</p>
+            <p class="price">₹350</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/title/Rich%20Dad%20Poor%20Dad-M.jpg">
+            <h3>Rich Dad Poor Dad</h3>
+            <p>Author: Robert Kiyosaki</p>
+            <p class="price">₹300</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/title/Atomic%20Habits-M.jpg">
+            <h3>Atomic Habits</h3>
+            <p>Author: James Clear</p>
+            <p class="price">₹400</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Online Book Store | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
